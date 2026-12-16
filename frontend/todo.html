@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+</head>
+<body>
+    <form methods="post" action="/submittodoitem">
+        <label for="ItemName">Item Name:</label>
+        <input type="text" id="ItemName" name="ItemName" required placeholder="Enter item name">
+
+        <label for="ItemDescription">Item Description:</label>
+        <input type="text" id="ItemDescription" name="ItemDescription" required placeholder="Enter item description">
+
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
