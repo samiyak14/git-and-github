@@ -13,7 +13,7 @@ db=client.test
 
 collection=db['git_assignment_to_do_list']
 
-app=Flask(__name__)
+app = Flask(__name__, template_folder='../frontend/templates')
 
 
 @app.route("/")
